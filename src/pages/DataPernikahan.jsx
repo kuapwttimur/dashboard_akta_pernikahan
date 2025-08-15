@@ -203,7 +203,7 @@ const DataPernikahan = () => {
 
 
           {/* Area kanan: Tambah Data */}
-          <Button color='primary' variant='solid' className=''>
+          <Button color='primary' variant='solid' className='' onClick={() => setCreateModal(true)}>
             Tambah Data
           </Button>
         </div>
